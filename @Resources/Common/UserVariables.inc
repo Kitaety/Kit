@@ -1,4 +1,4 @@
 [Rainmeter]
 [Variables]
 Lang=En
-Theme=Light
+Theme=Dark
