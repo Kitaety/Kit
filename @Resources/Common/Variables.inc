@@ -6,11 +6,13 @@ LinkCacheFolder=#@#LinkCache\
 IconCacheFolder=#@#IconCache\
 
 OuterPadding=5
+InnerPaddingTiny=5
 InnerPadding=10
+InnerPadding2x=20
 
-ContainerSizeTiny=55
-ContainerSize=110
-ContainerSize2x=220
+ContainerSizeTiny=40
+ContainerSize=80
+ContainerSize2x=160
 
 BackgroundSizeTiny=(#ContainerSizeTiny# - #OuterPadding# * 2)
 BackgroundSize=(#ContainerSize# - #OuterPadding# * 2)
@@ -19,16 +21,16 @@ BackgroundSize2x=(#ContainerSize2x# - #OuterPadding# * 2)
 TitleHeightTiny=(#TitleHeight# / 2)
 TitleHeight=20
 TitleHeight2x=(#TitleHeight# * 2)
-TitleWidthTiny=(#BackgroundSizeTiny# - #InnerPadding# * 2)
+TitleWidthTiny=(#BackgroundSizeTiny# - #InnerPaddingTiny# * 2)
 TitleWidth=(#BackgroundSize# - #InnerPadding# * 2)
-TitleWidth2x=(#BackgroundSize2x# - #InnerPadding# * 2)
+TitleWidth2x=(#BackgroundSize2x# - #InnerPadding2x# * 2)
 
-IconSizeTiny=(#BackgroundSizeTiny# - #TitleHeightTiny# - #InnerPadding# * 2)
-IconSizeWithoutTextTiny=(#BackgroundSizeTiny# - #InnerPadding# * 2)
+IconSizeTiny=(#BackgroundSizeTiny# - #TitleHeightTiny# - #InnerPaddingTiny# * 2)
+IconSizeWithoutTextTiny=(#BackgroundSizeTiny# - #InnerPaddingTiny# * 2)
 BasicIconSize=(#BackgroundSize# - #TitleHeight# - #InnerPadding# * 2)
 IconSizeWithoutText=(#BackgroundSize# - #InnerPadding# * 2)
-IconSize2x=(#BackgroundSize2x# - #TitleHeight2x# - #InnerPadding# * 2)
-IconSize2xWithoutText=(#BackgroundSize2x# - #InnerPadding# * 2)
+IconSize2x=(#BackgroundSize2x# - #TitleHeight2x# - #InnerPadding2x# * 2)
+IconSize2xWithoutText=(#BackgroundSize2x# - #InnerPadding2x# * 2)
 
 
 
