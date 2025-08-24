@@ -1,0 +1,3 @@
+[Rainmeter]
+[Variables]
+OpenText=Open
