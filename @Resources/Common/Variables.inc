@@ -18,14 +18,12 @@ BackgroundSizeTiny=(#ContainerSizeTiny# - #OuterPadding# * 2)
 BackgroundSize=(#ContainerSize# - #OuterPadding# * 2)
 BackgroundSize2x=(#ContainerSize2x# - #OuterPadding# * 2)
 
-TitleHeightTiny=(#TitleHeight# / 2)
 TitleHeight=20
 TitleHeight2x=(#TitleHeight# * 2)
 TitleWidthTiny=(#BackgroundSizeTiny# - #InnerPaddingTiny# * 2)
 TitleWidth=(#BackgroundSize# - #InnerPadding# * 2)
 TitleWidth2x=(#BackgroundSize2x# - #InnerPadding2x# * 2)
 
-IconSizeTiny=(#BackgroundSizeTiny# - #TitleHeightTiny# - #InnerPaddingTiny# * 2)
 IconSizeWithoutTextTiny=(#BackgroundSizeTiny# - #InnerPaddingTiny# * 2)
 BasicIconSize=(#BackgroundSize# - #TitleHeight# - #InnerPadding# * 2)
 IconSizeWithoutText=(#BackgroundSize# - #InnerPadding# * 2)
